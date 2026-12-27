@@ -3,26 +3,27 @@
 <h2 align="center">A passionate full stack web developer & Android reverse engineer</h2>
 <hr>
 
-<p>I am a seasoned senior developer with a comprehensive skill set spanning across Fullstack Development, Smart Contract Development, Mobile App Development and reverse engineering.<br>
-With a passion for innovation and a proven track record of delivering high-quality solutions, I bring a unique blend of technical proficiency and creative problem-solving to the table.<br>
-I have developed and deployed 1000 website and 100+ mobile projects in 25 years.</p>
-<p>I excel in both front-end and back-end technologies, ensuring seamless end-to-end development.<br>
-My proficiency in languages such as Java, JavaScript, Python, and frameworks like Node.js empowers me to create dynamic, responsive, and scalable web applications.</p>
+<p>I am an experienced senior developer with a broad skill set spanning Fullstack Development, Smart Contract Development, Mobile Application Development and Reverse Engineering.
+With a passion for innovation and a proven track record of delivering high-quality solutions, I bring a unique combination of technical prowess and creative problem solving.
+Over 25 years, I have developed and implemented 1000 websites and more than 100 mobile projects.
 
-<p>My highlights are:<br>
-• Enterprising manner: Software is not only a job but also my pleasure so I am always active in development.<br>
-• Quality and punctuality: With a work method focuses on the professional quality along with the development speed, the highest quality products and deadline are guaranteed at any cost.<br>
-• Flexible in any time zone: Based on years of experience working with clients from various countries, I am available to fit in any time zone, even in midnight or early morning here.<br>
-• Experience in each position: As I experienced in each position from newbie to lead developer step by step this why I already possess leadership to lead web & smart contract development team enough.<br>
-• Cultural diversity: As Russian I am well versed in Asian and European cultures.</p>
-<p>Especially I also specialize in blockchain, Android reverse engineering, DAO etc. <br>
-I have developed numerous marketplace websites as well as custom smart contracts on various blockchain technologies.<br>
-So I'm already familiar with Web5, OpenZeppelin, HardHat, Ganache and Remix.<br>
-From conceptualization to implementation, I have successfully guided numerous projects through the intricacies of creating and minting non-fungible tokens, ensuring uniqueness, security, and interoperability with blockchain standards. I also work with website, webapp, mobile app and special client-server applications.<br>
-My goal is to provide my expertise and development services to clients in order to assist them in running an efficient and profitable business, and to establish long-term business relationships with these clients.<br>
-Driven by a commitment to excellence, I am dedicated to staying at the forefront of technology trends and continuously expanding my skill set. <br>
-My holistic approach to software development, coupled with a keen understanding of blockchain ecosystems, positions me as a versatile professional capable of tackling complex challenges across multiple domains. <br>
-Let's connect and explore how my skills can contribute to the success of your projects!<br>
+I excel in both front-end and back-end technologies, ensuring seamless end-to-end development.
+My knowledge of languages ​​like Java, JavaScript, Python and frameworks like Node.js allows me to create dynamic, responsive and scalable web applications.
+
+My main points:
+• Entrepreneurial: Software is not so much a job as it is my pleasure, so I am always actively involved in development.
+• Quality and punctuality: The working method is focused on professional quality and speed of development, and the highest product quality and deadlines are guaranteed at all costs.
+• Flexibility in any time zone: Based on years of experience working with clients from different countries, I am willing to work in any time zone, even at midnight or early in the morning.
+• Experience in every role: Having worked my way up step by step from a newbie to a lead developer, I already have enough leadership skills to lead a team of web contract and smart contract developers.
+• Cultural diversity: Being Russian, I am well versed in Asian and European culture.
+
+In particular, I also specialize in blockchain, Android reverse engineering, DAOs, etc.
+I have developed many trading platforms, as well as custom smart contracts based on various blockchain technologies.
+From conceptualization to implementation, I have successfully managed numerous projects, understanding the intricacies of creating and issuing non-fungible tokens, ensuring uniqueness, security and compatibility with blockchain standards. I also work with websites, web applications, mobile applications and custom client-server applications.
+My goal is to provide clients with my expertise and development services to help them run efficient and profitable businesses and to establish long-term business relationships with those clients.
+With a passion for excellence, I strive to remain at the forefront of technology trends and continually expand my skill set.
+My holistic approach to software development combined with a deep understanding of the blockchain ecosystem positions me as a versatile professional capable of solving complex problems in various fields.
+Let's chat and find out how my skills can help your projects succeed!</p>
 
 WBR!</p>
 
